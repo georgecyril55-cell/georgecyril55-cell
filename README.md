@@ -6,7 +6,7 @@
 
 🌱 I am passionate about writing clean, maintainable code, continuously learning new technologies, and turning innovative ideas into impactful software.
 
-🎯 I am currently seeking opportunities where I can contribute, grow as a software engineer, and build scalable, user-focused applications.## Hi there 👋
+🎯 I am currently seeking opportunities where I can contribute, grow as a software engineer, and build scalable, user-focused applications.
 
 <!--
 **georgecyril55-cell/georgecyril55-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

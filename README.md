@@ -1,4 +1,12 @@
-## Hi there 👋
+👋 I am a Computer Science undergraduate with a strong interest in Full-Stack Development, Artificial Intelligence, and modern web technologies. 💻🤖
+
+🚀 I enjoy building practical applications that solve real-world problems, from AI-powered learning platforms to finance management and digital payment solutions.
+
+🛠️ My experience includes developing responsive web applications using React, Node.js, Express, and MongoDB, along with integrating AI and NLP features to enhance user experiences.
+
+🌱 I am passionate about writing clean, maintainable code, continuously learning new technologies, and turning innovative ideas into impactful software.
+
+🎯 I am currently seeking opportunities where I can contribute, grow as a software engineer, and build scalable, user-focused applications.## Hi there 👋
 
 <!--
 **georgecyril55-cell/georgecyril55-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
